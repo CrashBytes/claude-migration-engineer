@@ -1,0 +1,13 @@
+{
+  "name": "migration-engineer",
+  "description": "Migration Engineer skill for Claude Code. Assesses legacy systems, plans technology migrations using the 7 Rs framework, implements strangler fig patterns, and designs database migration strategies. Includes slash commands: /migrate, /legacy-audit.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CrashBytes",
+    "url": "https://crashbytes.ai"
+  },
+  "homepage": "https://crashbytes.ai/tutorials/building-claude-code-skills-scrum-master-anthropic-2026",
+  "repository": "https://github.com/CrashBytes/claude-migration-engineer",
+  "license": "Apache-2.0",
+  "keywords": ["migration", "legacy", "modernization", "cloud-migration", "strangler-fig", "replatform"]
+}
